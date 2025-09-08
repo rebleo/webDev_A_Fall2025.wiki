@@ -1,0 +1,1 @@
+Instad of Brightspace we will use this wiki
