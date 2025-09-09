@@ -4,4 +4,5 @@ Wednesday September 10
 * Intro to HTML
 * Assignment for Wednesday:
   * Reading: [As We May Think](https://web.mit.edu/STS.035/www/PDFs/think.pdf)- Vannevar Bush, 1945
-  * Create an HTML page in response to the reading. Include at least one image. Try some inline CSS Styling... more tbd
+  * Create an HTML page in response to the reading. Include at least one image. Research HTML tags Use **at least** 7 not gone over in class or in the sample code. Bonus: Try some inline CSS Styling. Take a screenshot of your code and of what it looks like in the browser, post online somewhere and add links below.
+
