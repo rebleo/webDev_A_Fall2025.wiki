@@ -1,5 +1,5 @@
 Wednesday September 10
-
+* Discuss Reading
 * Studio: Setting up Git / hub
 * Intro to HTML
 * Assignment for Wednesday:
