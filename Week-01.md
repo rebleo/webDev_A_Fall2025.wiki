@@ -1,4 +1,4 @@
-Wednesday September 10
+Wednesday September 15
 * Discuss Reading
 * Studio: Setting up Git / hub
 * Intro to HTML
