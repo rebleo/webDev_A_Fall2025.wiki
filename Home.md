@@ -7,3 +7,4 @@ Class participants!!
 * jim
 * jack
 * Phoebus [site] (https://hs5550-ph.github.io)
+* Jenny
