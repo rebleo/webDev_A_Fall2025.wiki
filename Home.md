@@ -8,3 +8,4 @@ Class participants!!
 * jack
 * Phoebus [site] (https://hs5550-ph.github.io)
 * Jenny
+* Quinn
