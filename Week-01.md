@@ -12,5 +12,6 @@ Monday September 15
 * Isabel Week 1 [site😛](https://isabel-hague.github.io/week1/index.html)
 * XinYan Week 1 [need to edit](https://xinyanc.github.io/introToWebDev/week1/index.html)
 * Phoebus [Week1](https://hs5550-ph.github.io/week1/index.html)
+
 Wednesday September 17
 
