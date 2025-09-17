@@ -8,7 +8,7 @@ Monday September 15
   * Create an HTML page in response to the reading. Include at least one image. Research HTML tags Use **at least** 7 not gone over in class or in the sample code. Bonus: Try some inline CSS Styling. Take a screenshot of your code and of what it looks like in the browser, post online somewhere and add links below.
 ##### Student Work:
 * rebecca - [my great homework - the code](https://github.com/rebleo/webDev_A_Fall2025/blob/master/week01/code/index.html) and the [browser](https://github.com/rebleo/webDev_A_Fall2025/blob/master/week01/code/webPage.png) 
-
+* [jenny](insert link here) - omg this was so diffucltu☎️
 
 Wednesday September 17
 
