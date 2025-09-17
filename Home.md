@@ -2,7 +2,7 @@ Class participants!!
 ##### Add your name below wiht a link to your website. If you are not yet "live" add your name with your favorite emoji. 
 
 * rebecca's great [site](http://rebleo.github.io) 💬 
-* isabel's [site]([isabel-hague.github.io](https://github.com/isabel-hague/isabel-hague.github.io/tree/main))
+* isabel's [site](isabel-hague.github.io](https://github.com/isabel-hague/isabel-hague.github.io/tree/main)
 * joe
 * jim
 * jack
