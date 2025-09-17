@@ -22,7 +22,7 @@
 * Isabel Week 1 [site😛](https://isabel-hague.github.io/week1/index.html)
 * XinYan Week 1 [need to edit](https://xinyanc.github.io/introToWebDev/week1/index.html)
 * Phoebus [Week1](https://hs5550-ph.github.io/week1/index.html)
-* Soyi Week 1 [site](https://github.com/soyichak/soyichak.github.io/blob/main/week1/index.html)
+* Soyi Week 1 [code](https://github.com/soyichak/soyichak.github.io/blob/main/week1/index.html) and the [browser](file:///Users/soyichak/Desktop/soyichak.github.io/week1/index.html)
 * Carl Week1 [hw1](https://js12848.github.io/hw1.html)
 
 
