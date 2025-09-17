@@ -15,4 +15,4 @@ Class participants!!
 * Soyi's [site](https://github.com/soyichak/soyichak.github.io)
 * KJ's [site](https://kjmo404.github.io/webDev_A_Fall2025/week01/codedemo/index.html)
 * Nadav's [site](https://Nadav-Sch.github.io)
-* Ryan's [site](rliao0421.github.io/Week_1.html)
+* Ryan's [site](https://rliao0421.github.io/Week_1.html)
