@@ -10,6 +10,7 @@ Monday September 15
 * rebecca - [my great homework - the code](https://github.com/rebleo/webDev_A_Fall2025/blob/master/week01/code/index.html) and the [browser](https://github.com/rebleo/webDev_A_Fall2025/blob/master/week01/code/webPage.png) 
 * [jenny](insert link here) - omg this was so diffucltu☎️
 * Isabel Week 1 [site😛](https://isabel-hague.github.io/week1/index.html)
+* XinYan Week 1 [need to edit](https://xinyanc.github.io/introToWebDev/week1/index.html)
 
 Wednesday September 17
 
