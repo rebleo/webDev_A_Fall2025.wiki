@@ -12,6 +12,6 @@ Class participants!!
 * Irene's [site](https://github.com/ireneyujihee/ireneyujihee.github.io/tree/main/ireneyujihee.github.io)
 * Carl [hw01](https://js12848.github.io)
 * XinYan's [site](https://xinyanc.github.io/introToWebDev) 😀
-* Soyi ([myWebsite](https://github.com/soyichak/soyichak.github.io/blob/main/myWebsite))
+* Soyi [site](https://github.com/soyichak/soyichak.github.io)
 * KJ's [site](https://kjmo404.github.io/webDev_A_Fall2025/week01/codedemo/index.html)
 * Nadav's [site](https://Nadav-Sch.github.io)
