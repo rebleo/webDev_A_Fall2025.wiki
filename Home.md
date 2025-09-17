@@ -11,3 +11,4 @@ Class participants!!
 * Quinn 😮
 * Irene's [site](https://github.com/ireneyujihee/ireneyujihee.github.io/tree/main/ireneyujihee.github.io)
 * Carl [hw01](https://github.com/js12848/js12848.github.io)
+* XinYan's [thinking site](https://xinyanc.github.io/introToWebDev/week1/index.html) 😀
