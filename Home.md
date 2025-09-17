@@ -8,7 +8,7 @@ Class participants!!
 * jack
 * Phoebus [site] (https://hs5550-ph.github.io)
 * Jenny [hw01](https://github.com/JennyDonghe/JennyDonghe.github.io)
-* Quinn 😮
+* Quinn [site](https://quinn-hoch.github.io)
 * Irene's [site](https://github.com/ireneyujihee/ireneyujihee.github.io/tree/main/ireneyujihee.github.io)
 * Carl [hw01](https://github.com/js12848/js12848.github.io)
 * XinYan's [site](https://xinyanc.github.io/introToWebDev) 😀
