@@ -14,4 +14,4 @@ Class participants!!
 * XinYan's [site](https://xinyanc.github.io/introToWebDev) 😀
 * Soyi ([myWebsite](https://github.com/soyichak/soyichak.github.io/blob/main/myWebsite))
 * KJ's [site](https://kjmo404.github.io/webDev_A_Fall2025/week01/codedemo/index.html)
-* Nadav's [site](Nadav-Sch.github.io)
+* Nadav's [site](https://Nadav-Sch.github.io)
