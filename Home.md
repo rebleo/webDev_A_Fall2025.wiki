@@ -7,5 +7,5 @@ Class participants!!
 * jim
 * jack
 * Phoebus [site] (https://hs5550-ph.github.io)
-* Jenny
+* Jenny [hw01](https://github.com/JennyDonghe/JennyDonghe.github.io)
 * Quinn 😮
