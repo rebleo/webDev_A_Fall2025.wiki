@@ -1,4 +1,4 @@
-Monday September 15
+#### Monday September 15
 * Discuss Reading
 * Studio: Setting up Git / hub
 * Intro to HTML
@@ -6,6 +6,16 @@ Monday September 15
 * Assignment for Wednesday:
   * Reading: [As We May Think](https://web.mit.edu/STS.035/www/PDFs/think.pdf)- Vannevar Bush, 1945
   * Create an HTML page in response to the reading. Include at least one image. Research HTML tags Use **at least** 7 not gone over in class or in the sample code. Bonus: Try some inline CSS Styling. Take a screenshot of your code and of what it looks like in the browser, post online somewhere and add links below.
+
+#### Wednesday September 17
+* Discuss Bush reading
+* look at HTML assignment 1 (which is also the reading response to the above)
+
+#### Assignment for Monday
+  * Create an HTML page in response to the Bush reading. Include at least one image. Research HTML tags Use **at least** 7 not gone over in class or in the sample code. Bonus: Try some inline CSS Styling. Take a screenshot of your code and of what it looks like in the browser, post online somewhere and add links below. 
+  * Reading for Wednesday's response: [Long Live the Web](https://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berner's Lee, 2010
+
+
 ##### Student Work:
 * rebecca - [my great homework - the code](https://github.com/rebleo/webDev_A_Fall2025/blob/master/week01/code/index.html) and the [browser](https://github.com/rebleo/webDev_A_Fall2025/blob/master/week01/code/webPage.png) 
 * [jenny](insert link here) - omg this was so diffucltu☎️
@@ -13,5 +23,5 @@ Monday September 15
 * XinYan Week 1 [need to edit](https://xinyanc.github.io/introToWebDev/week1/index.html)
 * Phoebus [Week1](https://hs5550-ph.github.io/week1/index.html)
 
-Wednesday September 17
+
 
