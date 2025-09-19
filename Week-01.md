@@ -24,7 +24,7 @@
 * Phoebus [Week1](https://hs5550-ph.github.io/week1/index.html)
 * Soyi Week 1 [code](https://github.com/soyichak/soyichak.github.io/blob/main/week1/index.html) and [browser](https://soyichak.github.io/week1/index.html)
 * Carl Week1 [hw1](https://js12848.github.io/hw1.html)
-* Irene's [site](https://ireneyujihee.github.io/week01/As%20We%20May%20Think%20Reflection.html)
+* Irene's week01 [code](https://github.com/ireneyujihee/ireneyujihee.github.io/blob/main/week01/As%20We%20May%20Think%20Reflection.html)&[site](https://ireneyujihee.github.io/week01/As%20We%20May%20Think%20Reflection.html)
 
 
 
