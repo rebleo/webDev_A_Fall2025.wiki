@@ -25,6 +25,7 @@
 * Soyi Week 1 [code](https://github.com/soyichak/soyichak.github.io/blob/main/week1/index.html) and [browser](https://soyichak.github.io/week1/index.html)
 * Carl Week1 [hw1](https://js12848.github.io/hw1.html)
 * Irene's week01 [code](https://github.com/ireneyujihee/ireneyujihee.github.io/blob/main/week01/As%20We%20May%20Think%20Reflection.html)&[site](https://ireneyujihee.github.io/week01/As%20We%20May%20Think%20Reflection.html)
+* KJ's site [Week 1](https://kjmo404.github.io/webDev_A_Fall2025/week01/codedemo/index.html)
 
 
 
