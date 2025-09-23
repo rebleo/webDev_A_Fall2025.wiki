@@ -19,3 +19,21 @@ Class participants!!
 * Charles' [site](https://ks6050.github.io)
 * Dona's [site](https://dml-777.github.io/)
 * Sierra 🤪
+***
+* Irene
+* Charles
+* Phoebus
+* Carl
+* Nadav
+* KJ
+* Dona
+* Ryan
+* Alex
+* Kyona
+* Quinn
+* Isabel
+* Jenny
+* Owen
+* Sierra
+* XinYan
+* Soyi
