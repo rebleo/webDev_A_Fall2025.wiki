@@ -1,5 +1,6 @@
 #### Wednesday September 24
 * Discuss Bush reading part 2
+* HTML + CSS - the box model
 * Intro to CSS
 
 Assignment for Wednesday:
