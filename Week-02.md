@@ -1,8 +1,15 @@
 #### Wednesday September 24
 * Discuss Bush reading part 2
+* Links - relative vs. absolute
 * HTML + CSS - the box model
 * Intro to CSS
 
 Assignment for Wednesday:
-* Reading: [Long Live the Web](https://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berner's Lee, 2010
-* Create an HTML page with an external styling sheet. Research and implement at least 7 HTML elements **and** 7 CSS properties you haven't yet implemented. 
+* Readings: [
+  * [Long Live the Web](https://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berner's Lee, 2010
+  * [Mozilla Manifesto](https://www.mozilla.org/en-US/about/manifesto/)
+
+
+* Create an HTML page with an external styling sheet: 
+  * Research and implement at least7 HTML elements **and** 7 CSS properties **you haven't yet** implemented. 
+  * Create two more files to link on your main page and control all three pages with one sheet. 
