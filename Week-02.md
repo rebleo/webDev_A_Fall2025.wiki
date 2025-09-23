@@ -13,6 +13,10 @@
   * Research and implement at least7 HTML elements **and** 7 CSS properties **you haven't yet** implemented. 
   * Create two more files to link on your main page and control all three pages with one sheet.
   * Post a link to your username.Github.io/whateverYouCallYourAssignment02 [below](#berners-lee-response-sites)
+  * Post a link **to your Github.io/assignment02** [below]
+
+#### Berners Lee Response Site
+* stdnet on
 
 #### Berners Lee Response Sites:
 * Irene
