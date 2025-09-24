@@ -15,9 +15,6 @@
   * Post a link to your username.Github.io/whateverYouCallYourAssignment02 [below](#berners-lee-response-sites)
   * Post a link **to your Github.io/assignment02** [below]
 
-#### Berners Lee Response Site
-* stdnet on
-
 #### Berners Lee Response Sites:
 * Irene
 * Charles
