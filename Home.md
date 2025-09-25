@@ -20,6 +20,7 @@ Class participants!!
 * Charles' [site](https://ks6050.github.io)
 * Dona's [site](https://dml-777.github.io/)
 * Sierra 🤪
+* Alex's [site](https://alee4938.github.io)
 ***
 * Irene
 * Charles
@@ -29,7 +30,6 @@ Class participants!!
 * KJ
 * Dona
 * Ryan
-* Alex
 * Kyona
 * Quinn
 * Isabel
