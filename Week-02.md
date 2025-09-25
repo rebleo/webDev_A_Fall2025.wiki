@@ -27,7 +27,7 @@
 * Alex
 * Kyona
 * Quinn
-* Isabel [Week 2👩🏻‍💻](isabel-hague.github.io/week2/index.html)
+* Isabel [Week 2👩🏻‍💻](https://isabel-hague.github.io/week2/index.html)
 * Jenny
 * Owen
 * Sierra
