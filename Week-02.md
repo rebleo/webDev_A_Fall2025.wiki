@@ -16,7 +16,7 @@
   * Post a link **to your Github.io/assignment02** [below]
 
 #### Berners Lee Response Sites:
-* Irene
+* Irene [week02 site](https://ireneyujihee.github.io/week02/index.html)
 * Charles
 * Phoebus
 * Carl
