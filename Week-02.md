@@ -26,7 +26,7 @@
 * Ryan
 * Alex
 * Kyona
-* Quinn
+* Quinn [week 2!](https://quinn-hoch.github.io/index3.html)
 * Isabel [Week 2👩🏻‍💻](https://isabel-hague.github.io/week2/index.html)
 * Jenny[hw02](https://jennydonghe.github.io/week02/index.html)
 * Owen (https://otc2009.github.io/)
