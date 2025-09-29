@@ -17,7 +17,7 @@
 
 #### Berners Lee Response Sites:
 * Irene [week02 site](https://ireneyujihee.github.io/week02/index.html)
-* Charles
+* Charles [week2](https://ks6050.github.io/week02/week2.html)
 * Phoebus [Week 2](https://hs5550-ph.github.io/week2/index.html)
 * Carl [Week 2](https://js12848.github.io/HW2/index.html)
 * Nadav
