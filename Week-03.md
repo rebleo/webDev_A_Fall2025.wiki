@@ -3,11 +3,10 @@
 
 
 #### Monday September 29
-* Discuss Berners Lee reading and response sites
-* More CSS
+* code studio and catch up
 
 #### Wednesday October 1
-* Responsive CSS
+* Review reading response 2 sites
  
 
 Reading: https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf
