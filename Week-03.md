@@ -1,5 +1,7 @@
 #### Monday September 29
 * code studio and catch up
+* Finish up HTML 
+* Graphic Design
 * Intro to responsive web
 
 #### Wednesday October 1
