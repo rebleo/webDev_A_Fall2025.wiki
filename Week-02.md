@@ -28,7 +28,7 @@
 * Kyona
 * Quinn
 * Isabel [Week 2👩🏻‍💻](https://isabel-hague.github.io/week2/index.html)
-* Jenny
+* Jenny[hw02](https://jennydonghe.github.io/week02/index.html)
 * Owen
 * Sierra
 * XinYan [week 2 website!](https://xinyanc.github.io/introToWebDev/week2/index.html)
