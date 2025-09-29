@@ -31,5 +31,5 @@
 * Jenny
 * Owen
 * Sierra
-* XinYan
+* XinYan [week 2 website!](https://xinyanc.github.io/introToWebDev/week2/index.html)
 * Soyi
