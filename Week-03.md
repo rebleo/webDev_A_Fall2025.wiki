@@ -7,4 +7,4 @@
 * Intro to net.art pair programming project
  
 
-#### Reading: [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
+#### Reading for Response Due Wednesday: [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
