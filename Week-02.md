@@ -24,7 +24,7 @@
 * KJ [Week 2](https://kjmo404.github.io/webDev_A_Fall2025/week02/index.html)
 * Dona
 * Ryan
-* Alex
+* Alex [Week 2](https://alee4938.github.io/week2/index.html)
 * Kyona
 * Quinn [week 2!](https://quinn-hoch.github.io/index3.html)
 * Isabel [Week 2👩🏻‍💻](https://isabel-hague.github.io/week2/index.html)
