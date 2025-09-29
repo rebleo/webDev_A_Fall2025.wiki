@@ -18,7 +18,7 @@
 
 ##### Student Work:
 * rebecca - [my great homework - the code](https://github.com/rebleo/webDev_A_Fall2025/blob/master/week01/code/index.html) and the [browser](https://github.com/rebleo/webDev_A_Fall2025/blob/master/week01/code/webPage.png) 
-* [jenny](insert link here) - omg this was so diffucltu☎️
+* Jenny [week1](https://JennyDonghe.github.io/week01/index.html)
 * Isabel Week 1 [site😛](https://isabel-hague.github.io/week1/index.html)
 * XinYan Week 1 [Thinking Website](https://xinyanc.github.io/introToWebDev/week1/index.html)
 * Phoebus [Week1](https://hs5550-ph.github.io/week1/index.html)
