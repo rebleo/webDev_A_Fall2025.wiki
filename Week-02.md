@@ -30,6 +30,7 @@
 * Isabel [Week 2👩🏻‍💻](https://isabel-hague.github.io/week2/index.html)
 * Jenny[hw02](https://jennydonghe.github.io/week02/index.html)
 * Owen (https://otc2009.github.io/)
-* Sierra
+* Sierra [week 2](https://sierracole.github.io/week1/index.html)
 * XinYan [week 2 website!](https://xinyanc.github.io/introToWebDev/week2/index.html)
 * Soyi [week 2](https://soyichak.github.io/week2/index.html)
+
