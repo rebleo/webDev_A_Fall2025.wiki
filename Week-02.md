@@ -32,4 +32,4 @@
 * Owen
 * Sierra
 * XinYan [week 2 website!](https://xinyanc.github.io/introToWebDev/week2/index.html)
-* Soyi
+* Soyi [week 2](https://soyichak.github.io/week2/index.html)
