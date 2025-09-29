@@ -21,7 +21,7 @@
 * Phoebus [Week 2](https://hs5550-ph.github.io/week2/index.html)
 * Carl [Week 2](https://js12848.github.io/HW2/index.html)
 * Nadav
-* KJ
+* KJ [Week 2](https://kjmo404.github.io/webDev_A_Fall2025/week02/index.html)
 * Dona
 * Ryan
 * Alex
