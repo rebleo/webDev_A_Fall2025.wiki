@@ -4,7 +4,7 @@
 * HTML + CSS - the box model
 * Intro to CSS
 
-#### Assignment for Monday:
+#### Assignment for Wedneseday Oct 1
 * Readings: 
   * [Long Live the Web](https://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berner's Lee, 2010
   * [Mozilla Manifesto](https://www.mozilla.org/en-US/about/manifesto/)
