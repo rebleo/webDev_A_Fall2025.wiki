@@ -19,7 +19,7 @@
 * Irene [week02 site](https://ireneyujihee.github.io/week02/index.html)
 * Charles
 * Phoebus [Week 2](https://hs5550-ph.github.io/week2/index.html)
-* Carl
+* Carl [Week 2](https://js12848.github.io/HW02/index.html)
 * Nadav
 * KJ
 * Dona
