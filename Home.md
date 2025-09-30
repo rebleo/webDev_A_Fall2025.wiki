@@ -17,7 +17,7 @@ Class participants!!
 * Soyi's [site](https://github.com/soyichak/soyichak.github.io)
 * KJ's [site](https://kjmo404.github.io/webDev_A_Fall2025/)
 * Nadav's [site](https://Nadav-Sch.github.io)
-* Ryan's [site](https://rliao0421.github.io/Week_1.html)
+* Ryan's [site](https://github.com/rliao0421/rliao0421.github.io)
 * Charles' [site](https://ks6050.github.io)
 * Dona's [site](https://dml-777.github.io/)
 * Sierra 🤪
