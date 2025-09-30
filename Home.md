@@ -3,9 +3,6 @@ Class participants!!
 
 * rebecca's great [site](http://rebleo.github.io) 💬 
 * isabel's [site](https://isabel-hague.github.io/)
-* joe
-* jim
-* jack
 * Kyona 💯 
 * Owen's [site](https://otc2009.github.io/)
 * Phoebus [site](https://hs5550-ph.github.io)
