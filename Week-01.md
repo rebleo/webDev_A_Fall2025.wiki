@@ -28,6 +28,6 @@
 * KJ's site [Week 1](https://kjmo404.github.io/webDev_A_Fall2025/week01/codedemo/index.html)
 * Alex Week 1 [code](https://github.com/alee4938/alee4938.github.io/blob/main/week1/index.html) and [site](https://alee4938.github.io/week1/index.html)
 * Quinn [Week 1](https://quinn-hoch.github.io/index2.html)
-* Ryan [Week 1] (https://rliao0421.github.io/Week%201/First%20reading%20response.html)
+* Ryan [Week 1](https://rliao0421.github.io/Week%201/First%20reading%20response.html)
 
 
