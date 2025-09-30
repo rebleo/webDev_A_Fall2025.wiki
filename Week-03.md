@@ -6,7 +6,8 @@
 
 #### Wednesday October 1
 * Review reading response 2 sites
-* Intro to net.art pair programming project
+* Intro to net.art
  
 
-#### Reading for Response Due Wednesday: [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
+#### Reading for Response Due Wednesday: 
+* [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
