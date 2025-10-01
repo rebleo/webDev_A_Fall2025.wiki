@@ -3,6 +3,7 @@
 * Finish up HTML 
 * Graphic Design
 * Intro to responsive web
+***
 
 #### Wednesday October 1
 * Review reading response 2 sites - Long Live teh Web, etc
