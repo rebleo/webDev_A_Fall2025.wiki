@@ -9,8 +9,9 @@
 * Responsive Web
 * In class exercise: [positioning](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning)
 * On Graphic Design
-* Intro to the Medium is the Massage
- 
 
-#### Reading for Response Due Wednesday: 
-* [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
+#### Assignment:
+* [🐸 Responsive CSS Game - Flexbox Froggy](https://flexboxfroggy.com/)  
+* [🥕 Responsive CSS Game - Grid Garden](https://cssgridgarden.com/)
+* Reading for Response Due NEXT Wednesday Oct 8: 
+  * [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
