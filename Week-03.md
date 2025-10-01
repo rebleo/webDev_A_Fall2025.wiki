@@ -5,8 +5,10 @@
 * Intro to responsive web
 
 #### Wednesday October 1
-* Review reading response 2 sites
-* Intro to net.art
+* Review reading response 2 sites - Long Live teh Web, etc
+* Responsive Web
+* On Graphic Design
+* Intro to the Medium is the Massage
  
 
 #### Reading for Response Due Wednesday: 
