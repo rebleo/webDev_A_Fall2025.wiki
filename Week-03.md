@@ -6,9 +6,9 @@
 
 #### Wednesday October 1
 * Review reading response 2 sites - Long Live teh Web, etc
-* Responsive Web
-* In class exercise: [positioning](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning)
+* In class exercise: [POSITIONING](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning)
 * On Graphic Design
+* Intro to Responsive Web
 
 #### Assignment:
 * [🐸 Responsive CSS Game - Flexbox Froggy](https://flexboxfroggy.com/)  
