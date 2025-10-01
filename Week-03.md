@@ -8,7 +8,7 @@
 * Review reading response 2 sites - Long Live teh Web, etc
 * On Graphic Design
 * REMOVING a file from a repo
-* In class exercise: [POSITIONING](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning)
+* In class exercise: [POSITIONING](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning) + [Paul Rand](https://www.paulrand.design/)
 * Intro to Responsive Web
 
 #### Assignment:
