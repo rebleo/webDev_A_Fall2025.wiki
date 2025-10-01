@@ -13,8 +13,27 @@
 * Intro to Responsive Web
 
 #### Assignment:
+* Finish your Paul Rand code exercise. Push it to your repo, post a link to it below. We'll see what everyone came up with on monday.
 * [🐸 Responsive CSS Game - Flexbox Froggy](https://flexboxfroggy.com/)  
 * [🥕 Responsive CSS Game - Grid Garden](https://cssgridgarden.com/)
 * Based on the above - continue designing your home page and make it responsive. We will look at these **in class** on monday... so make it something you're proud to show the class!!!
 * Reading for Response Due NEXT Wednesday Oct 8: 
   * [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
+
+##### Paul Rand websites:
+* Irene
+* Charles
+* Phoebus
+* Carl
+* Nadav
+* KJ
+* Dona
+* Ryan
+* Kyona
+* Quinn
+* Isabel
+* Jenny
+* Owen
+* Sierra 
+* XinYan
+* Soyi
