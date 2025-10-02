@@ -31,7 +31,7 @@
 * Ryan
 * Kyona
 * Quinn
-* Isabel
+* Isabel [Rand Site](https://isabel-hague.github.io/week3/Rand/dada.html)
 * Jenny
 * Owen
 * Sierra 
