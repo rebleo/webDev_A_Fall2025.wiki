@@ -21,7 +21,7 @@
   * [The Medium is the Massage](https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
 
 ##### Paul Rand websites:
-* Irene
+* Irene [week03 class exercise cite](https://ireneyujihee.github.io/week03/class%20exercise/)
 * Charles
 * Phoebus
 * Carl
