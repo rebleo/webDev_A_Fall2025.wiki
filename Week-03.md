@@ -31,7 +31,7 @@
 * Ryan
 * Kyona
 * Quinn
-* Isabel [Rand Site](https://isabel-hague.github.io/week3/Rand/dada.html)[Week 3](https://isabel-hague.github.io/week3/index.html)
+* Isabel [Rand Site](https://isabel-hague.github.io/week3/Rand/dada.html)& [Week 3](https://isabel-hague.github.io/week3/index.html)
 * Jenny
 * Owen
 * Sierra 
