@@ -23,7 +23,7 @@
 ##### Paul Rand websites:
 * Irene [week03 class exercise](https://ireneyujihee.github.io/week03/class%20exercise/)
 * Charles
-* Phoebus
+* Phoebus [Rand](https://hs5550-ph.github.io/week3/rand.html) and [Reading Response](https://hs5550-ph.github.io/week3/index.html)
 * Carl
 * Nadav
 * KJ
