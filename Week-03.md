@@ -25,7 +25,7 @@
 * Charles [rand](https://ks6050.github.io/week03/rand.html)
 * Phoebus [Rand](https://hs5550-ph.github.io/week3/rand.html) and [Reading Response](https://hs5550-ph.github.io/week3/index.html)
 * Carl [week03](https://js12848.github.io/week03/rand.html)
-* Nadav [Rand](https://nadav-sch.github.io/week3.html)
+* Nadav [Rand & Dada](https://nadav-sch.github.io/week3.html)
 * KJ
 * Dona
 * Ryan
