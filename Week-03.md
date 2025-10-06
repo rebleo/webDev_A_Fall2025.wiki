@@ -37,3 +37,4 @@
 * Sierra 
 * XinYan: [Paul Rand website](https://xinyanc.github.io/introToWebDev/week3/classCode/index.html) and [week 3 website]()
 * Soyi [Paul Rand](https://soyichak.github.io/PaulRand/index.html)
+* Alex [Rand](https://alee4938.github.io/week3/index.html)
