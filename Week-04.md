@@ -1,5 +1,6 @@
 #### Monday October 6
-* Discuss the Medium is the Massage
+* Look at and discuss Paul Rand exercise
+* the Medium is the Massage
 ##### Assignment:
 The Medium is the Massage reading response site due
 
