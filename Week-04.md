@@ -7,6 +7,6 @@
 
 #### Wednesday October 8
 * Discuss tMITM sites
-* Intro to net.art
+* Intro to Ways of Seeing - John Berger, 1972
 
 #### The Medium is the Message response sites:
