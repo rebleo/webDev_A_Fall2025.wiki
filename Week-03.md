@@ -34,7 +34,7 @@
 * Isabel [Rand Site](https://isabel-hague.github.io/week3/Rand/dada.html)& [Week 3](https://isabel-hague.github.io/week3/index.html)
 * Jenny[week03 Paul Rand](https://jennydonghe.github.io/home.html)
 * Owen [Rand Site](https://otc2009.github.io/paul.html)
-* Sierra [week 3] (https://sierracole.github.io/week3/index.html)
+* Sierra [week 3](https://sierracole.github.io/week3/index.html)
 * XinYan: [Paul Rand website](https://xinyanc.github.io/introToWebDev/week3/classCode/index.html) and [week 3 website]()
 * Soyi [Paul Rand](https://soyichak.github.io/PaulRand/index.html)
 * Alex [Rand](https://alee4938.github.io/week3/index.html)
