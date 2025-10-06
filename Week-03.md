@@ -24,7 +24,7 @@
 * Irene [week03 class exercise](https://ireneyujihee.github.io/week03/class%20exercise/)
 * Charles
 * Phoebus [Rand](https://hs5550-ph.github.io/week3/rand.html) and [Reading Response](https://hs5550-ph.github.io/week3/index.html)
-* Carl
+* Carl [week03](https://js12848.github.io/week03/rand.html)
 * Nadav
 * KJ
 * Dona
