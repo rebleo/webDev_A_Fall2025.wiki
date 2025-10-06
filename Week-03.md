@@ -30,7 +30,7 @@
 * Dona
 * Ryan
 * Kyona
-* Quinn
+* Quinn's [Rand Site](https://quinn-hoch.github.io/week3/rand.html)
 * Isabel [Rand Site](https://isabel-hague.github.io/week3/Rand/dada.html)& [Week 3](https://isabel-hague.github.io/week3/index.html)
 * Jenny[week03 Paul Rand](https://jennydonghe.github.io/home.html)
 * Owen [Rand Site](https://otc2009.github.io/paul.html)
