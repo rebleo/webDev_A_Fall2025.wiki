@@ -36,5 +36,5 @@
 * Owen [Rand Site](https://otc2009.github.io/paul.html)
 * Sierra [week 3](https://sierracole.github.io/week3/index.html)
 * XinYan: [Paul Rand website](https://xinyanc.github.io/introToWebDev/week3/classCode/index.html) and [week 3 website](https://xinyanc.github.io/introToWebDev/week3/index.html)
-* Soyi [Paul Rand](https://soyichak.github.io/PaulRand/index.html) [week3](https://soyichak.github.io/week3/index.html)
+* Soyi [Paul Rand](https://soyichak.github.io/PaulRand/index.html) and [week3](https://soyichak.github.io/week3/index.html)
 * Alex [Rand](https://alee4938.github.io/week3/index.html)
