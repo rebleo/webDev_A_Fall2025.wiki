@@ -11,5 +11,5 @@
 
 #### The Medium is the Message response sites:
 
-Isabel [Reflection: from last week](https://isabel-hague.github.io/week3/index.html) + [Responsive Site🧠💻](https://isabel-hague.github.io/week4/index.html)
-XinYan's [The Medium is the Massage](https://xinyanc.github.io/introToWebDev/week3/index.html)
+* Isabel [Reflection: from last week](https://isabel-hague.github.io/week3/index.html) + [Responsive Site🧠💻](https://isabel-hague.github.io/week4/index.html)
+* XinYan's [The Medium is the Massage](https://xinyanc.github.io/introToWebDev/week3/index.html)
