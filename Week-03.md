@@ -32,7 +32,7 @@
 * Kyona
 * Quinn's [Rand Site](https://quinn-hoch.github.io/week3/rand.html)
 * Isabel [Rand Site](https://isabel-hague.github.io/week3/Rand/dada.html)& [Week 3](https://isabel-hague.github.io/week3/index.html)
-* Jenny[week03 Paul Rand](https://jennydonghe.github.io/home.html)
+* Jenny[week03 Paul Rand](https://jennydonghe.github.io/home.html)/[week03 reading](https://JennyDonghe.github.io/week03/read.html)
 * Owen [Rand Site](https://otc2009.github.io/paul.html)
 * Sierra [week 3](https://sierracole.github.io/week3/index.html)
 * XinYan: [Paul Rand website](https://xinyanc.github.io/introToWebDev/week3/classCode/index.html) and [week 3 website](https://xinyanc.github.io/introToWebDev/week3/index.html)
