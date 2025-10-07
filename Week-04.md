@@ -13,4 +13,4 @@
 
 * Isabel [Reflection: from last week](https://isabel-hague.github.io/week3/index.html) + [Responsive Site🧠💻](https://isabel-hague.github.io/week4/index.html)
 * XinYan's [The Medium is the Massage](https://xinyanc.github.io/introToWebDev/week3/index.html)
-*Irene [week04:mcLuhan](https://ireneyujihee.github.io/week04/mcLuhan.html)
+* Irene [week04:mcLuhan](https://ireneyujihee.github.io/week04/mcLuhan.html)
