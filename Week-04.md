@@ -8,6 +8,8 @@
 #### Wednesday October 8
 * Discuss tMITM sites
 * Intro to Ways of Seeing - John Berger, 1972
+* Assignment:
+  * Watch all four episodes of Ways of Seeing, reading response due Wednesday 15
 
 #### The Medium is the Message response sites:
 
