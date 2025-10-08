@@ -18,3 +18,4 @@
 * Irene [week04:mcLuhan](https://ireneyujihee.github.io/week04/mcLuhan.html)
 * Ryan [Reading response](https://rliao0421.github.io/Weeks/Reading%20Responses/Test.html)
 * Phoebus [Reading Response](https://hs5550-ph.github.io/week3/index.html)
+* Alex [Reading Response](https://alee4938.github.io/week4)
