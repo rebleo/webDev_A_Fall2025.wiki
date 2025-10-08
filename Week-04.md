@@ -32,4 +32,4 @@
 * Alex [Reading Response](https://alee4938.github.io/week4)
 * Owen [The Medium is the Massage](https://otc2009.github.io/week3.html)
 * Sierra [Reflection from Monday](https://sierracole.github.io/week3/index.html)
-* Nadav [Medium is the Massage] (https://nadav-sch.github.io/week4/week4.html)
+* Nadav [Medium is the Massage](https://nadav-sch.github.io/week4/week4.html)
