@@ -28,7 +28,7 @@
 * Nadav [Rand & Dada](https://nadav-sch.github.io/week3.html)
 * KJ
 * Dona
-* Ryan [Rand](https://rliao0421.github.io/Class%20exercise/rand.html) and [reading response] (https://rliao0421.github.io/Weeks/Reading%20Responses/Test.html)
+* Ryan [Rand](https://rliao0421.github.io/Class%20exercise/rand.html) and [reading response](https://rliao0421.github.io/Weeks/Reading%20Responses/Test.html)
 * Kyona
 * Quinn's [Rand Site](https://quinn-hoch.github.io/week3/rand.html)
 * Isabel [Rand Site](https://isabel-hague.github.io/week3/Rand/dada.html)& [Week 3](https://isabel-hague.github.io/week3/index.html)
