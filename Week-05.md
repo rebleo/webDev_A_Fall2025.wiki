@@ -4,4 +4,12 @@
 #### Wednesday October 15
 
 
-#### 
+##### Ways of Seeing - John Berger Response Sites
+* Think about your creative McLuhan responses - please use that same design thinking in your Berger response. 
+* Use this assignment to catch up on any concepts you may have missed and the long weekend to hand in assignments you have missed Weeks 1 - 4. Go back through the sample code and resources [from the repo](https://github.com/rebleo/webDev_A_Fall2025/tree/master). Your sites must be responsive and include:
+  1. [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) and/or [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) display
+  2. Absolute and relative positioning
+  3. Google font API
+  4. meta viewport tag
+  5. some CSS animation / transition
+  
