@@ -9,11 +9,18 @@
 * Discuss tMITM sites
 * Intro to Ways of Seeing - John Berger, 1972
 * Assignment: 
-  * Watch all four episodes of Ways of Seeing, **reading response due Wednesday 15**
+  * Watch all four episodes of Ways of Seeing, **reading response due Wednesday 15** [POST YR LINK Here](https://github.com/rebleo/webDev_A_Fall2025/wiki/Week-05#student-response-sites)
   * [Episode 1](https://www.youtube.com/watch?v=P-4LwAuTw7k) - watched in class on Wednesday
   * [Epidose 2](https://www.youtube.com/watch?v=bZR06JJWaJM)
   * [Episode 3](https://www.youtube.com/watch?v=m3amhbmOC18)
   * [Episode 4](https://www.youtube.com/watch?v=1pT8JQvu8Uo)
+* Think about your creative McLuhan responses - please use that same design thinking in your Berger response. 
+* Use this assignment to catch up on any concepts you may have missed and the long weekend to hand in assignments you have missed Weeks 1 - 4. Go back through the sample code and resources [from the repo](https://github.com/rebleo/webDev_A_Fall2025/tree/master). Your sites must be responsive and include:
+  1. [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) and/or [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) display
+  2. Absolute and relative positioning
+  3. Google font API
+  4. meta viewport tag
+  5. some CSS animation / transition
 
 #### The Medium is the Message response sites:
 
