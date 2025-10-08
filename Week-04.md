@@ -15,7 +15,7 @@
   * [Episode 3](https://www.youtube.com/watch?v=m3amhbmOC18)
   * [Episode 4](https://www.youtube.com/watch?v=1pT8JQvu8Uo)
 * Think about your creative McLuhan responses - please use that same design thinking in your Berger response. 
-* Use this assignment to catch up on any concepts you may have missed and the long weekend to hand in assignments you have missed Weeks 1 - 4. Go back through the sample code and resources [from the repo](https://github.com/rebleo/webDev_A_Fall2025/tree/master). Your sites must be responsive and include:
+* Use this assignment to catch up on any concepts you may have missed and the long weekend to hand in assignments you have missed Weeks 1 - 4. **I will not accept any late assignments weeks 1-4 after Wednesday** Go back through the sample code and resources [from the repo](https://github.com/rebleo/webDev_A_Fall2025/tree/master). Your sites must be responsive and include:
   1. [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) and/or [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) display
   2. Absolute and relative positioning
   3. Google font API
