@@ -26,7 +26,7 @@
 * Phoebus [Rand](https://hs5550-ph.github.io/week3/rand.html)
 * Carl [week03](https://js12848.github.io/week03/rand.html) and [Reading Response](https://js12848.github.io/week03/response.html)
 * Nadav [Rand & Dada](https://nadav-sch.github.io/week3.html)
-* KJ
+* KJ [Rand](https://kjmo404.github.io/webDev_A_Fall2025/week03/codedemo/rand.html)
 * Dona
 * Ryan [Rand](https://rliao0421.github.io/Class%20exercise/rand.html) and [reading response](https://rliao0421.github.io/Weeks/Reading%20Responses/Test.html)
 * Kyona
