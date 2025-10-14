@@ -36,3 +36,4 @@
 * Jenny [Medium is the Massage](https://jennydonghe.github.io/week03/read.html)
 * Soyi [Medium is the Message](https://soyichak.github.io/week3/index.html)
 * KJ [Medium is the Message](https://kjmo404.github.io/webDev_A_Fall2025/week03/index.html)
+* Charles [Medium is the Message](https://ks6050.github.io/week0301/week3.html)
