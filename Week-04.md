@@ -34,3 +34,4 @@
 * Sierra [Reflection from Monday](https://sierracole.github.io/week3/index.html)
 * Nadav [Medium is the Massage](https://nadav-sch.github.io/week4/week4.html)
 * Jenny [Medium is the Massage](https://jennydonghe.github.io/week03/read.html)
+* Soyi [Medium is the Message](https://soyichak.github.io/week3/index.html)
