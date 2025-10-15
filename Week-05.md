@@ -1,10 +1,11 @@
 #### **Tuesday** October 14
+* Screening: [The Social Network](https://camo.githubusercontent.com/6befbfe4fdf8000a11861aaa5c5dcbd71ea3af90d8bd3b1db412da3e6a18f552/68747470733a2f2f6d2e6d656469612d616d617a6f6e2e636f6d2f696d616765732f492f3531387a5637463339714c2e5f41435f2e6a7067), 2010
 * note to class - peep [alex's mcluhan code](https://alee4938.github.io/week4/)
 ***
 
-![zucks](https://camo.githubusercontent.com/6befbfe4fdf8000a11861aaa5c5dcbd71ea3af90d8bd3b1db412da3e6a18f552/68747470733a2f2f6d2e6d656469612d616d617a6f6e2e636f6d2f696d616765732f492f3531387a5637463339714c2e5f41435f2e6a7067)
 
 #### Wednesday October 15
+* Discuss / Critique Ways of Seeing and adjacent code
 
 
 ##### Ways of Seeing - John Berger Response Sites
