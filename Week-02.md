@@ -25,7 +25,7 @@
 * Dona
 * Ryan [Week 2](https://rliao0421.github.io/Weeks/Reading%20Responses/Week%202%20Reading%20Response.html)
 * Alex [Week 2](https://alee4938.github.io/week2/index.html)
-* Kyona
+* Kyona [week 2] (http://127.0.0.1:5500/assignment02/assignment02/index.html)
 * Quinn [week 2!](https://quinn-hoch.github.io/index3.html)
 * Isabel [Week 2👩🏻‍💻](https://isabel-hague.github.io/week2/index.html)
 * Jenny[hw02](https://jennydonghe.github.io/week02/index.html)
