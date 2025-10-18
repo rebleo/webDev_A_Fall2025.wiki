@@ -33,7 +33,7 @@ Class participants!!
 * Isabel
 * Jenny
 * Owen
-* Sierra [site](https://sierracole.github.io/Main%20Site.html)
+* Sierra [site](https://sierracole.github.io/MainSite.html)
 * XinYan
 * Soyi
 
