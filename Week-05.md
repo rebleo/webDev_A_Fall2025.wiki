@@ -4,7 +4,7 @@
 ***
 
 
-#### Wednesday October 15
+#### Monday October 20th
 * Discuss / Critique Ways of Seeing and adjacent code
 
 
