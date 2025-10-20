@@ -25,4 +25,5 @@
 * KJ [Week 5](https://kjmo404.github.io/webDev_A_Fall2025/week04/index.html)
 * Sierra [Week 5](https://viewing-pleasure.netlify.app/)
 * Nadav [Week 5](https://nadav-sch.github.io/week5/week5.html)
+* Soyi [Week 5](https://soyichak.github.io/week5/index.html)
   
