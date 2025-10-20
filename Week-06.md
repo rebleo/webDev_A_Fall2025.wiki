@@ -1,5 +1,6 @@
 #### Monday October 20th
 * Discuss / Critique Ways of Seeing and adjacent code
+* Finish the Social Network
 * Intro to JavaScript
 * Intro to pair programming
 * Assignment:
