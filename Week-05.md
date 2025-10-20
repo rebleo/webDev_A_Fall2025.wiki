@@ -3,11 +3,6 @@
 
 ***
 
-
-#### Monday October 20th
-* Discuss / Critique Ways of Seeing and adjacent code
-
-
 ##### Ways of Seeing - John Berger Response Sites
 * Think about your creative McLuhan responses - please use that same design thinking in your Berger response. 
 * Use this assignment to catch up on any concepts you may have missed and the long weekend to hand in assignments you have missed Weeks 1 - 4. Go back through the sample code and resources [from the repo](https://github.com/rebleo/webDev_A_Fall2025/tree/master). Your sites must be responsive and include:
