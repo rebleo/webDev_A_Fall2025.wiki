@@ -12,3 +12,5 @@ Using this [starter code](https://github.com/rebleo/webDev_A_Fall2025/tree/maste
   * [The Document Object Model](https://eloquentjavascript.net/14_dom.html)
   * [style object](https://javascript.plainenglish.io/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
 
+#### Whole Earth Response sites:
+
