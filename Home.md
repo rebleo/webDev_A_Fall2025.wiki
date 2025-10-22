@@ -9,7 +9,7 @@ Class participants!!
 * Jenny [hw01](https://github.com/JennyDonghe/JennyDonghe.github.io)
 * Quinn [site](https://quinn-hoch.github.io)
 * Irene's [site](https://ireneyujihee.github.io/week00/homepage.html)
-* Carl [hw01](https://js12848.github.io)
+* Carl [site](https://js12848.github.io)
 * XinYan's [site](https://xinyanc.github.io/introToWebDev) 😀
 * Soyi's [site](https://soyichak.github.io/responsive/index.html)
 * KJ's [site](https://kjmo404.github.io/webDev_A_Fall2025/)
