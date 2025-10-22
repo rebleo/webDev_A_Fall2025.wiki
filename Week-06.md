@@ -7,5 +7,8 @@
   * Before next class, take some time looking through the [Whole Earth Archive](https://wholeearth.info/) - find a few listings you find interesting. Come to class prepared to work with a partner to create a quick and dirty javascript response to the listing in class. 
 
 #### Wednesday October 22th
-* Code Studio: The BUTTON (whole earth edition)
+Using this [starter code](https://github.com/rebleo/webDev_A_Fall2025/tree/master/week06/code) create a webpage using JavaScript that includes something from the Whole Earth Archive you found interesting. No need to write a formal response, just use images, language from the archive, JS functionality and CSS styling to create your interactive design. Use the below readings to help with your work.
+  * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
+  * [The Document Object Model](https://eloquentjavascript.net/14_dom.html)
+  * [style object](https://javascript.plainenglish.io/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
 
