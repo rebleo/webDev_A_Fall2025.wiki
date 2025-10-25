@@ -15,4 +15,5 @@ Using this [starter code](https://github.com/rebleo/webDev_A_Fall2025/tree/maste
 #### Whole Earth Response sites:
 * Irene [Week06](https://ireneyujihee.github.io/week06/week06.html)
 * Isabel [Week6](https://isabel-hague.github.io/week6/index.html)
+* Phoebus [Week 6](https://hs5550-ph.github.io/week6/index.html)
 
