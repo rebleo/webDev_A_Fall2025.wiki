@@ -29,7 +29,7 @@
 * KJ [Rand](https://kjmo404.github.io/webDev_A_Fall2025/week03/codedemo/rand.html)
 * Dona
 * Ryan [Rand](https://rliao0421.github.io/Class%20exercise/rand.html) and [reading response](https://rliao0421.github.io/Weeks/Reading%20Responses/Test.html)
-* Kyona
+* Kyona [week3](https://kkj7845.github.io/week03/index.html)
 * Quinn's [Rand Site](https://quinn-hoch.github.io/week3/rand.html)
 * Isabel [Rand Site](https://isabel-hague.github.io/week3/Rand/dada.html)& [Week 3](https://isabel-hague.github.io/week3/index.html)
 * Jenny[week03 Paul Rand](https://jennydonghe.github.io/home.html)/[week03 reading](https://JennyDonghe.github.io/week03/read.html)
