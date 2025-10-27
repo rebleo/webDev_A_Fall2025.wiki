@@ -19,5 +19,6 @@ Using this [starter code](https://github.com/rebleo/webDev_A_Fall2025/tree/maste
 * Quinn [Week 6](https://quinn-hoch.github.io/exp/index.html)
 * Soyi [Week 6](https://soyichak.github.io/week6/index.html)
 * Sierra [Week 6](https://sierracole.github.io/week6/wholeEarth/index.html)
+* XinYan [week 6](https://xinyanc.github.io/introToWebDev/week6/index.html)
 
 
