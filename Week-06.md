@@ -20,5 +20,6 @@ Using this [starter code](https://github.com/rebleo/webDev_A_Fall2025/tree/maste
 * Soyi [Week 6](https://soyichak.github.io/week6/index.html)
 * Sierra [Week 6](https://sierracole.github.io/week6/wholeEarth/index.html)
 * XinYan [week 6](https://xinyanc.github.io/introToWebDev/week6/index.html)
+* Ryan [Week 6](https://rliao0421.github.io/Weeks/Reading%20Responses/Week_6.html)
 
 
