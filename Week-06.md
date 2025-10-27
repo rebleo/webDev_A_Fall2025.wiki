@@ -17,5 +17,6 @@ Using this [starter code](https://github.com/rebleo/webDev_A_Fall2025/tree/maste
 * Isabel [Week6](https://isabel-hague.github.io/week6/index.html)
 * Phoebus [Week 6](https://hs5550-ph.github.io/week6/index.html)
 * Quinn [Week 6](https://quinn-hoch.github.io/exp/index.html)
+* Soyi [Week 6](https://soyichak.github.io/week6/index.html)
 
 
