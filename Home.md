@@ -6,7 +6,7 @@ Class participants!!
 * Kyona's [site](https://kkj7845.github.io/)
 * Owen's [site](https://otc2009.github.io/)
 * Phoebus [site](https://hs5550-ph.github.io)
-* Jenny [hw01](https://github.com/JennyDonghe/JennyDonghe.github.io)
+* Jenny [site](https://jennydonghe.github.io/home.html)
 * Quinn [site](https://quinn-hoch.github.io)
 * Irene's [site](https://ireneyujihee.github.io/week00/homepage.html)
 * Carl [site](https://js12848.github.io)
