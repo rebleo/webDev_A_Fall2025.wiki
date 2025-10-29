@@ -28,4 +28,5 @@
 * Soyi [Week 5](https://soyichak.github.io/week5/index.html)
 * Ryan [Week 5](https://rliao0421.github.io/Weeks/Reading%20Responses/Week_5_Reading_Response.html)
 * Alex [Week 5](https://alee4938.github.io/week5/index.html)
+* Kyona [Week 5](https://kkj7845.github.io/week05/berger-response.html)
   
