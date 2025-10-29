@@ -27,4 +27,5 @@ Using this [starter code](https://github.com/rebleo/webDev_A_Fall2025/tree/maste
 * Charles [Week 6](https://ks6050.github.io/week06/index.html)
 * Jenny[week06](https://JennyDonghe.github.io/week06/index.html)
 * Carl[week06](https://js12848.github.io/week06/index.html)
+* Kyona[week06](https://kkj7845.github.io/week06/)
 
