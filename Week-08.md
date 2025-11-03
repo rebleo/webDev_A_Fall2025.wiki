@@ -3,6 +3,14 @@
 * Intro to net.art 
 * Intro Pair Programming Presentation Project
   
-
+<h5>Groups</h5>
+<ol>
+    <li> Soyi, Jenny & Dona</li>
+    <li> Carl, KJ & Xinyan</li>
+    <li> Sierra, Nadav & Ryan </li>
+    <li> Isabel & Kyona</li>
+    <li> Charles, Irene & Phoebus </li>
+    <li> Alex, Quinn & Owen</li>
+</ol>
 #### Wednesday November 5
 
