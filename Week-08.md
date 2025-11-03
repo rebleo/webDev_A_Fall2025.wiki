@@ -10,7 +10,7 @@
     <li> Sierra, Nadav & Ryan </li>
     <li> Isabel & Kyona</li>
     <li> Charles, Irene & Phoebus </li>
-    <li> Alex, Quinn & Owen</li>
+    <li> Alex, Quinn & Owen</li> : https://anthology.rhizome.org/intotime-com
 </ol>
 
 #### Wednesday November 5
