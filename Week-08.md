@@ -3,15 +3,15 @@
 * Intro to net.art 
 * Intro Pair Programming Presentation Project
   
-<h5>Groups</h5>
-<ol>
-    <li> Soyi, Jenny & Dona</li>[nasty-nets](https://anthology.rhizome.org/nasty-nets)
-    <li> Carl, KJ & Xinyan</li> [Death Imitates Language](https://anthology.rhizome.org/death-imitates-language)
-    <li> Sierra, Nadav & Ryan </li>: [black flash](https://anthology.rhizome.org/blacklash)
-    <li> Isabel & Kyona </li>: (https://everythingiveeverwantedtoknow.com/index.html)
-    <li> Charles, Irene & Phoebus </li>:[the revolving network](https://therevolvinginternet.com/)
-    <li> Alex, Quinn & Owen</li> :[into time](https://anthology.rhizome.org/intotime-com)
-</ol>
+#### Groups 
+
+* Soyi, Jenny & Dona[nasty-nets](https://anthology.rhizome.org/nasty-nets)
+* Carl, KJ & Xinyan [Death Imitates Language](https://anthology.rhizome.org/death-imitates-language)
+* Sierra, Nadav & Rya: [black flash](https://anthology.rhizome.org/blacklash)
+* Isabel & Kyona: (https://everythingiveeverwantedtoknow.com/index.html)
+* Charles, Irene & Phoebus:[the revolving network](https://therevolvinginternet.com/)
+* Alex, Quinn & Owen:[into time](https://anthology.rhizome.org/intotime-com)
+
 
 #### Wednesday November 5
-
+* Group net.art studio 
