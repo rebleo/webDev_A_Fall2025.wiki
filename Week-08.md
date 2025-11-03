@@ -9,7 +9,7 @@
     <li> Carl, KJ & Xinyan</li> [Death Imitates Language](https://anthology.rhizome.org/death-imitates-language)
     <li> Sierra, Nadav & Ryan </li>: [black flash](https://anthology.rhizome.org/blacklash)
     <li> Isabel & Kyona </li>: (https://everythingiveeverwantedtoknow.com/index.html)
-    <li> Charles, Irene & Phoebus: [the revolving network](https://therevolvinginternet.com/) </li> 
+    <li> Charles, Irene & Phoebus[the revolving network](https://therevolvinginternet.com/) </li> 
     <li> Alex, Quinn & Owen</li> :[into time](https://anthology.rhizome.org/intotime-com)
 </ol>
 
