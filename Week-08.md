@@ -8,7 +8,7 @@
 * Soyi, Jenny & Dona[nasty-nets](https://anthology.rhizome.org/nasty-nets)
 * Carl, KJ & Xinyan [Death Imitates Language](https://anthology.rhizome.org/death-imitates-language)
 * Sierra, Nadav & Rya: [black flash](https://anthology.rhizome.org/blacklash)
-* Isabel & Kyona: (https://everythingiveeverwantedtoknow.com/index.html)
+* Isabel & Kyona:[everythingiveeverwantedtoknow](https://everythingiveeverwantedtoknow.com/index.html)
 * Charles, Irene & Phoebus:[the revolving network](https://therevolvinginternet.com/)
 * Alex, Quinn & Owen:[into time](https://anthology.rhizome.org/intotime-com)
 
