@@ -10,3 +10,4 @@
 
 
 #### Wednesday November 12
+* Screening: [The Social Dilemma](https://www.youtube.com/watch?v=uaaC57tcci0), 2020
