@@ -5,7 +5,7 @@
   
 #### Groups 
 
-* Soyi, Jenny & Dona[nasty-nets](https://anthology.rhizome.org/nasty-nets)
+* Soyi & Jenny[nasty-nets](https://anthology.rhizome.org/nasty-nets)
 * Carl, KJ & Xinyan [Death Imitates Language](https://anthology.rhizome.org/death-imitates-language)
 * Sierra, Nadav & Rya: [black flash](https://anthology.rhizome.org/blacklash)
 * Isabel & Kyona:[everythingiveeverwantedtoknow](https://anthology.rhizome.org/everythingiveeverwantedtoknow-com)
