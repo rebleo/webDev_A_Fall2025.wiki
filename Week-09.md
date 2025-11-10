@@ -6,6 +6,7 @@
   * KJ, Carl, XinYan [Death Imitates Language
 ](https://xinyanc.github.io/DeathImitatesLanguage/index.html)
   * [Nadav, Sierra, Ryan](https://nadav-sch.github.io/week8/blacklash/index.html)
+  * [Alex, Owen, Quinn](https://alee4938.github.io/net.art/1/index.html)
 
 
 #### Wednesday November 12
