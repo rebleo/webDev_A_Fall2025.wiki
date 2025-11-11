@@ -7,6 +7,7 @@
   * [Alex, Owen, Quinn](https://alee4938.github.io/net.art/1/index.html)
   * KJ, Carl, XinYan [Death Imitates Language
 ](https://xinyanc.github.io/DeathImitatesLanguage/index.html)
+* Jenny, Soyi [nastynet](https://github.com/JennyDonghe/web_group/main.html)
 
 
 #### Wednesday November 12
