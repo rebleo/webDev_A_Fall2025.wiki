@@ -11,7 +11,7 @@
 
 
 #### Wednesday November 12
-* Screening: [The Social Dilemma](https://www.youtube.com/watch?v=uaaC57tcci0), 2020
+* Screening: [The Social Dilemma](https://vimeo.com/1074932986), 2020 (it's on netflix but also click taht link for an open source version.
 * Assignment: 
   * For Monday, rewatch at least 15 minutes of the part that most impressed you and create a website that responds to it. Feel free to get creative. If you do not have access to Netflix, please reach out to me as I can help you out with open source versions. Post by your name below. 
 
