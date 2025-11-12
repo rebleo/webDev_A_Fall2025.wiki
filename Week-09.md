@@ -22,7 +22,6 @@
 * Carl
 * Nadav
 * KJ
-* Dona
 * Ryan
 * Kyona
 * Quinn
