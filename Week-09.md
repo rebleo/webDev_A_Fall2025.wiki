@@ -25,7 +25,7 @@
 * Ryan
 * Kyona
 * Quinn
-* Isabel
+* Isabel [Social Dilemma Response](https://isabel-hague.github.io/week10/index)
 * Jenny
 * Owen
 * Sierra 
