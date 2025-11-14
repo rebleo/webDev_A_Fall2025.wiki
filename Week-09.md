@@ -16,7 +16,7 @@
   * For Monday, rewatch at least 15 minutes of the part that most impressed you and create a website that responds to it. Feel free to get creative. If you do not have access to Netflix, please reach out to me as I can help you out with open source versions. Post by your name below. 
 
 #### Social Dilemma Response sites:
-* Irene
+* Irene [week09 social dilemma](https://ireneyujihee.github.io/week09/socialdilemma.html)
 * Charles
 * Phoebus
 * Carl
