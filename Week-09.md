@@ -24,7 +24,7 @@
 * KJ
 * Ryan
 * Kyona
-* Quinn [Social Dilema Response](https://quinn-hoch.github.io/SocialDilema/index.html)
+* Quinn [Social Dilemma Response](https://quinn-hoch.github.io/SocialDilema/index.html)
 * Isabel [Social Dilemma Response](https://isabel-hague.github.io/week10/index)
 * Jenny
 * Owen
