@@ -18,7 +18,7 @@
 #### Social Dilemma Response sites:
 * Irene [week09 social dilemma](https://ireneyujihee.github.io/week09/socialdilemma.html)
 * Charles
-* Phoebus
+* Phoebus [Week 9](https://hs5550-ph.github.io/week9/index.html)
 * Carl
 * Nadav
 * KJ
