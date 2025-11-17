@@ -27,7 +27,7 @@
 * Quinn [Social Dilemma Response](https://quinn-hoch.github.io/SocialDilemma/index.html)
 * Isabel [Social Dilemma Response](https://isabel-hague.github.io/week10/index)
 * Jenny [week09](https://JennyDonghe.github.io/week09/index.html)
-* Owen
+* Owen [week9](https://otc2009.github.io/Week9/week9.html)
 * Sierra [week9](https://sierracole.github.io/week9/index.html)
 * XinYan [week9](https://xinyanc.github.io/introToWebDev/week9/index.html)
 * Soyi
