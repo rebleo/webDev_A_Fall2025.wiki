@@ -17,7 +17,7 @@ Class participants!!
 * Ryan's [site](https://github.com/rliao0421/rliao0421.github.io)
 * Charles' [site](https://ks6050.github.io)
 * Dona's [site](https://dml-777.github.io/)
-* Sierra 🤪
+* Sierra [site](https://sierracole.github.io/MainSite.html)🤪
 * Alex's [site](https://alee4938.github.io)
 ***
 * Irene
