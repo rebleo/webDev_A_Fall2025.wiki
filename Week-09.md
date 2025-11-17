@@ -19,7 +19,7 @@
 * Irene [week09 social dilemma](https://ireneyujihee.github.io/week09/socialdilemma.html)
 * Charles
 * Phoebus [Week 9](https://hs5550-ph.github.io/week9/index.html)
-* Carl
+* Carl [Week 9](https://js12848.github.io/week09/index.html)
 * Nadav
 * KJ
 * Ryan
