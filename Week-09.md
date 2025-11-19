@@ -30,4 +30,4 @@
 * Owen [week9](https://otc2009.github.io/Week9/week9.html)
 * Sierra [week9](https://sierracole.github.io/week9/index.html)
 * XinYan [week9](https://xinyanc.github.io/introToWebDev/week9/index.html)
-* Soyi
+* Soyi [week9](https://soyichak.github.io/week9/index.html)
