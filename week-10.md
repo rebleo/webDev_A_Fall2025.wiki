@@ -14,3 +14,4 @@
 * Carl [Week10](https://js12848.github.io/week10/index.html)
 * Kyona [Week10](https://kkj7845.github.io/week10/)
 * Charles [Week10](https://ks6050.github.io/week10/index.html)
+* XinYan [week10](https://xinyanc.github.io/introToWebDev/week10/index.html)
