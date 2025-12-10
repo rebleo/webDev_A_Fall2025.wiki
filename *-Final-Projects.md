@@ -5,7 +5,7 @@
 * Nadav
 * KJ
 * Ryan
-* Kyona
+* Kyona [Bookshelf](https://kkj7845.github.io/Final/index.html)
 * Quinn
 * Isabel [MoodMeal](https://isabel-hague.github.io/FinalProject/index.html)
 * Jenny
