@@ -4,6 +4,7 @@
 * Carl [Re seeing the web](https://js12848.github.io/Final_Project/index.html)
 * Nadav [Interactive Playlist](https://nadav-sch.github.io/final-project.html)
 * KJ
+* Alex
 * Ryan
 * Kyona [Bookshelf](https://kkj7845.github.io/Final/index.html)
 * Quinn
@@ -13,4 +14,3 @@
 * Sierra
 * XinYan [MyCloset](https://xinyanc.github.io/introToWebDev/myCloset/index.html)
 * Soyi [Planner](https://soyichak.github.io/planner/index.html)
-* Alex
