@@ -1,6 +1,6 @@
 * Irene
 * Charles
-* Phoebus
+* Phoebus [3D World Image Map](https://hs5550-ph.github.io/Final_Project/index.html)
 * Carl
 * Nadav
 * KJ
