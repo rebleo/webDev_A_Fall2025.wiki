@@ -11,5 +11,5 @@
 * Jenny
 * Owen
 * Sierra
-* XinYan
+* XinYan [MyCloset](https://xinyanc.github.io/introToWebDev/myCloset/index.html)
 * Soyi
