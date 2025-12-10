@@ -9,7 +9,7 @@
 * Quinn
 * Isabel [MoodMeal](https://isabel-hague.github.io/FinalProject/index.html)
 * Jenny
-* Owen
+* Owen [FlickArt](https://otc2009.github.io/Final/index.html)
 * Sierra
 * XinYan [MyCloset](https://xinyanc.github.io/introToWebDev/myCloset/index.html)
 * Soyi
