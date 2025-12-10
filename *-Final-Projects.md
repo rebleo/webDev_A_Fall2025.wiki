@@ -13,3 +13,4 @@
 * Sierra
 * XinYan [MyCloset](https://xinyanc.github.io/introToWebDev/myCloset/index.html)
 * Soyi [Planner](https://soyichak.github.io/planner/index.html)
+* Alex
