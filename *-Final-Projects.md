@@ -2,7 +2,7 @@
 * Charles
 * Phoebus [3D World Image Map](https://hs5550-ph.github.io/Final_Project/index.html)
 * Carl
-* Nadav
+* Nadav [Interactive Playlist](https://nadav-sch.github.io/final-project.html)
 * KJ
 * Ryan
 * Kyona [Bookshelf](https://kkj7845.github.io/Final/index.html)
