@@ -12,4 +12,4 @@
 * Owen [FlickArt](https://otc2009.github.io/Final/index.html)
 * Sierra
 * XinYan [MyCloset](https://xinyanc.github.io/introToWebDev/myCloset/index.html)
-* Soyi
+* Soyi [Planner](https://soyichak.github.io/planner/index.html)
