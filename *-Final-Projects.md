@@ -9,7 +9,7 @@
 * Kyona [Bookshelf](https://kkj7845.github.io/Final/index.html)
 * Quinn [Context](https://quinn-hoch.github.io/FINAL/index.html)
 * Isabel [MoodMeal](https://isabel-hague.github.io/FinalProject/index.html)
-* Jenny
+* Jenny[final project](https://JennyDonghe.github.io/finalproject/index.html)
 * Owen [FlickArt](https://otc2009.github.io/Final/index.html)
 * Sierra
 * XinYan [MyCloset](https://xinyanc.github.io/introToWebDev/myCloset/index.html)
