@@ -11,6 +11,6 @@
 * Isabel [MoodMeal](https://isabel-hague.github.io/FinalProject/index.html)
 * Jenny[final project](https://JennyDonghe.github.io/finalproject/index.html)
 * Owen [FlickArt](https://otc2009.github.io/Final/index.html)
-* Sierra
+* Sierra [Toma-Doll](https://toma-doll.netlify.app/)
 * XinYan [MyCloset](https://xinyanc.github.io/introToWebDev/myCloset/index.html)
 * Soyi [Planner](https://soyichak.github.io/planner/index.html)
