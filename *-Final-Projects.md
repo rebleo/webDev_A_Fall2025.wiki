@@ -1,7 +1,7 @@
 * Irene [Doll Up](https://ireneyujihee.github.io/finalproject/dollup.html)
 * Charles [Survivor game](https://ks6050.github.io/final/index.html)
 * Phoebus [3D World Image Map](https://hs5550-ph.github.io/Final_Project/index.html)
-* Carl [Re seeing the web](https://js12848.github.io/Final_Project/index.html)
+* Carl [Re seeing the web](https://js12848.github.io/Final_Project/index.html) [New Version](https://js12848.github.io/Final_Project/index.html)
 * Nadav [Interactive Playlist](https://nadav-sch.github.io/final-project.html)
 * KJ
 * Alex
